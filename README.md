@@ -1,2 +1,2 @@
 # IANSAn
-Integrated Analytical and Numerical Solutions for Atmospheres in Non-LTE
+Integrated Analytical and Numerical Solutions for Atmospheres in non-LTE
